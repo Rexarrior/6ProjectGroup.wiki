@@ -5,6 +5,7 @@
 * [Алгоритм работы над задачей в проекте](https://docs.google.com/document/d/1aEYofEZ7AcHoD1uvwg_d_SZcQS9geWYw0E7mvUTHSC8/edit)
 * [Статья об эмуляторе эволюции с хабра](https://habr.com/post/418545/)
 * [Видео работы эмулятора эволюции с хабра](https://www.youtube.com/watch?v=PCx228KcOow)
-
+* [Рекомендации по code review ч1](https://habr.com/post/340550/)
+* [Рекомендации по code review ч2](https://habr.com/post/342244/)
 **Устарело**
 * [Инструкция по загрузке в git первого проекта.](https://docs.google.com/document/d/12ndO0gkg9GhEc-KfZwnhxpLPaPfwwJJcwNxkKGdjBpE/edit)
