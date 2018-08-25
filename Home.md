@@ -17,6 +17,7 @@
 * [Рустам Афанасьев](https://vk.com/rcrvk)
 * [Никита Елфимов](https://vk.com/elfimovnik)
 * [Артур Шухтуев](https://vk.com/aptypuk97)
+* [Данил Габдулисманов](https://vk.com/yung_gdv)
 
 ***
 
