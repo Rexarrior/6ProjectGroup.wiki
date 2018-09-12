@@ -4,7 +4,7 @@
 
 Посетите полезные ссылки: [Полезные ссылки](https://github.com/Rexarrior/6ProjectGroup/wiki/Usefull-links)
 
-Посетите таблицу отчетности: [Отчетность](https://docs.google.com/spreadsheets/d/1-aYP9GyBfav1WKDobKR9ttiL8BfzTvOyaK-jDfB0_HY/edit#gid=0)
+Посетите таблицу лекций: [Порядок лекций](https://docs.google.com/spreadsheets/d/1BrsAzjajhNaTdxnIRvyXIGHhY5n7bsrNrPiyDDL_uSM/edit?usp=sharing)
 
 ***
 
